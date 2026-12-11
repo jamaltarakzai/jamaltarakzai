@@ -25,7 +25,7 @@
 | 🧪 | S-002: first PX4 VTOL SITL flight, setup and preflight checks | done |
 | 🧪 | S-003: VTOL back-transition test, `VT_B_TRANS_DUR` and FW altitude loss | done |
 | 📈 | Python flight-log tools: transition analyzer, batch CSV report, parameter check | done |
-| 🛠️ | Real field repair cases (R-001 …) | in progress |
+| 🛠️ | Real field repair cases (R-001 …) | done |
 | 🧪 | S-001: GPS loss injected in VTOL SITL, diagnosed from the log | planned |
 | 🔌 | I-001: payload / camera pod integration | planned |
 | ✈️ | F-001: 60 kg quadplane flight test plan | planned |
