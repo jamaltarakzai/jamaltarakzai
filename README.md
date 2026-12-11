@@ -20,7 +20,7 @@ I lead UAV maintenance and integration work that keeps aircraft mission-ready. M
 - Built and trained a **30-person avionics and composite-repair team across four sites**.
 - Wrote maintenance and training manuals for **nine UAV platforms**.
 - Trained **200+ operators**, including on heavy UAVs up to **400 kg**.
-- Logged **6,000+ UAV flight hours** across survey, mining, agriculture and testing.
+- Logged **2,500+ UAV flight hours** across survey, mining, agriculture and testing.
 
 ### Technical focus
 
