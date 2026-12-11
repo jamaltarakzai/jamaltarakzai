@@ -1,49 +1,53 @@
 <h1 align="center">Jamal Ahmed Mohmand</h1>
-<p align="center"><b>UAV Technical Lead · UAV Integration, Repair & Flight Test</b><br>
-25+ years in aircraft avionics and unmanned systems · Ex-Pakistan Air Force · PMP®</p>
+<p align="center"><b>UAV Technical Lead | UAS Maintenance & MRO | Avionics Integration & Troubleshooting | Fleet Readiness | PX4 & ArduPilot Log Analysis</b><br>
+25+ years across aviation electronics, jet engines and unmanned systems · Saudi Arabia</p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/jamal-ahmed-uav"><img src="https://img.shields.io/badge/LinkedIn-jamal--ahmed--uav-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<img src="https://img.shields.io/badge/Based%20in-Jizan%2C%20Saudi%20Arabia-2A7049" alt="Location">
-<img src="https://img.shields.io/badge/Open%20to-UAV%20roles%20worldwide-B5650F" alt="Open to work">
+<a href="https://www.linkedin.com/in/jamal-ahmed-uav"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+<a href="https://github.com/jamaltarakzai/uav-integration-portfolio"><img src="https://img.shields.io/badge/GitHub-UAV%20Portfolio-181717?logo=github&logoColor=white" alt="UAV portfolio"></a>
 </p>
 
 ---
 
 ### About me
-- **Now:** UAV Technical Lead at GGAS Aviation Services, leading 30 engineers and technicians on UAV maintenance, repair and ground support.
-- **Fleet results:** built a 100% in-house repair capability and returned **4,000+ UAVs** to service.
-- **Before:** 20 years in Pakistan Air Force avionics, jet engines and ISR UAV systems; 3,300+ hours of ISR UAV missions.
-- **Heavy VTOL:** maintenance, integration and training on VTOL UAVs up to 400 kg.
-- **Payloads:** LiDAR, magnetometer, hyperspectral, thermal, photogrammetry, methane detection.
 
-### Current work (Nov 2026 – Feb 2027)
-**PX4 / ArduPilot integration, flight-log analysis and flight test planning**, with a 60 kg twin-boom quadplane VTOL as the target aircraft. Results are published as case studies in the portfolio.
+I lead UAV maintenance and integration work that keeps aircraft mission-ready. My background includes 25+ years across aviation electronics, jet engines and unmanned systems, including 20 years in aviation maintenance and commercial and government UAV work since 2021. I work across maintenance, repair, aircraft modification, avionics integration, component-level fault isolation, fleet readiness, payload integration and operator training. I also analyze PX4 and ArduPilot flight logs with Python to investigate faults and recurring issues.
 
-| | Case study | Status |
-|---|---|---|
-| 🧪 | S-002: first PX4 VTOL SITL flight, setup and preflight checks | done |
-| 🧪 | S-003: VTOL back-transition test, `VT_B_TRANS_DUR` and FW altitude loss | done |
-| 📈 | Python flight-log tools: transition analyzer, batch CSV report, parameter check | done |
-| 🛠️ | Real field repair cases (R-001 …) | done |
-| 🧪 | S-001: GPS loss injected in VTOL SITL, diagnosed from the log | planned |
-| 🔌 | I-001: payload / camera pod integration | planned |
-| ✈️ | F-001: 60 kg quadplane flight test plan | planned |
+### Selected results
 
-➡️ **Portfolio:** [uav-integration-portfolio](https://github.com/jamaltarakzai/uav-integration-portfolio)
+- Returned **4,000+ UAVs to service** through an in-house repair capability.
+- Raised fleet serviceability to **83% within one year**.
+- Built and trained a **30-person avionics and composite-repair team across four sites**.
+- Wrote maintenance and training manuals for **nine UAV platforms**.
+- Trained **200+ operators**, including on heavy UAVs up to **400 kg**.
+- Logged **6,000+ UAV flight hours** across survey, mining, agriculture and testing.
 
-### Tools and skills
+### Technical focus
 
-**Autopilots:** PX4 · ArduPilot (QuadPlane)
-**Ground stations:** QGroundControl · Mission Planner
-**Protocols & interfaces:** MAVLink · UART · I2C · CAN / DroneCAN
-**Simulation & logs:** Gazebo SITL · Flight Review · PlotJuggler · Python (pyulog, pandas, matplotlib)
-**Software:** C++ · Python · Linux (Ubuntu) · Git / GitHub
+**UAV maintenance and MRO** · **Avionics integration and troubleshooting** · **Fleet readiness** · **PX4 and ArduPilot** · **Python flight-log analysis** · **GNSS and datalinks** · **ESCs, motors, batteries and power systems** · **Payload integration and calibration** · **LiDAR, magnetometer, hyperspectral and photogrammetry payloads**
 
-**Hands-on:** flight controller, GNSS and datalink fault finding · component-level repair and soldering · firmware updates and calibration · payload integration and calibration · maintenance programs, logs and spare-parts control · technician and operator training (200+ trained).
+### Selected project
 
-### Certifications
-GACA UAS Operator (Saudi Arabia) · EASA UAS Open Category A1/A3 & A2 · PMP® · NEBOSH IGC · IOSH Managing Safely
+**[I-002 — Fixed-Wing VTOL Avionics Board Characterization](https://github.com/jamaltarakzai/uav-integration-portfolio/tree/main/integration/I-002-fixed-wing-vtol-avionics-characterization)**  
+Ongoing independent project documenting a fixed-wing VTOL flight controller, GPS/CAN module, board interfaces and evidence-based pinout verification.
+
+**[UAV Integration, Repair & Flight Test Portfolio](https://github.com/jamaltarakzai/uav-integration-portfolio)**  
+Portfolio of UAV integration work, flight-log analysis tools, technical notes and case studies.
+
+### Education
+
+- Diploma of Associate Engineering (DAE), Electrical and Electronics Engineering
+- BA, Sociology
+- MBA, Human Resources Management
+
+### Professional credentials
+
+PMP® · GACA UAS Operator · EASA Open Category A1/A3 · NEBOSH IGC · IOSH Managing Safely
+
+### Target roles
+
+UAV Technical Lead · UAS Maintenance Lead or Manager · Avionics Integration Lead · Senior hands-on UAV maintenance roles
 
 ---
-<p align="center"><i>Repair cases are written without client names, locations, serial numbers or restricted documents.</i></p>
+
+<p align="center"><i>Portfolio case studies use appropriate evidence and omit client-identifying or restricted information.</i></p>
